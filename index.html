@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>18 Anos da Mavi — Convite</title>
+  <meta name="description" content="Te convido para celebrar os 18 anos da Mavi! Domingo, 27 de Dezembro às 21:00 no Espaço Tulipa, Osasco. Dress code: Balada (Não se esqueça de brilhar)." />
+
+  <!-- Open Graph para compartilhamento no WhatsApp -->
+  <meta property="og:title" content="18 Anos da Mavi ✨" />
+  <meta property="og:description" content="Domingo, 27 de Dezembro às 21:00 • Espaço Tulipa, Osasco. Dress code: Balada (Não se esqueça de brilhar)!" />
+  <meta property="og:image" content="https://nerdluiz.github.io/18-anos-da-mavi/assets/images/convite.jpg" />
+  <meta property="og:url" content="https://nerdluiz.github.io/18-anos-da-mavi/" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Kaushan+Script&family=Playfair+Display:ital,wght@0,700;1,800;1,900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fundo de partículas/glitter sutil -->
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navegação flutuante -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-pill" aria-label="Navegação principal">
+      <a href="#inicio" class="nav-brand">18<span class="nav-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#local">Local</a></li>
+        <li><a href="#dress-code">Dress Code</a></li>
+        <li><a href="#presentes">Presentes</a></li>
+      </ul>
+      <a href="#pix" class="nav-cta">Pix ✨</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="inicio">
+      <!-- Globos espelhados decorativos -->
+      <img src="assets/images/disco-ball.jpg" alt="" class="disco-ball disco-top-left" aria-hidden="true" />
+      <img src="assets/images/disco-ball.jpg" alt="" class="disco-ball disco-top-right" aria-hidden="true" />
+      <img src="assets/images/disco-ball.jpg" alt="" class="disco-ball disco-bottom-right" aria-hidden="true" />
+
+      <!-- Estrelinhas prateadas decorativas -->
+      <svg class="star-accent star-1" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2 L38.5 23.5 L60 32 L38.5 40.5 L32 62 L25.5 40.5 L4 32 L25.5 23.5 Z" fill="url(#silverGrad)" />
+        <defs>
+          <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="50%" stop-color="#cbd5e1" />
+            <stop offset="100%" stop-color="#64748b" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <svg class="star-accent star-2" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2 L38.5 23.5 L60 32 L38.5 40.5 L32 62 L25.5 40.5 L4 32 L25.5 23.5 Z" fill="url(#silverGrad)" />
+      </svg>
+
+      <div class="hero-content reveal">
+        <div class="hero-eyebrow">Save the Date • 27 de Dezembro</div>
+
+        <h1 class="hero-title">
+          <span class="script-happy">Happy</span>
+          <span class="script-birthday">birthday!</span>
+        </h1>
+
+        <div class="chrome-18-wrapper" aria-label="18 anos da Mavi">
+          <span class="chrome-18" data-text="18">18</span>
+          <span class="chrome-18-sub">anos da Mavi</span>
+        </div>
+
+        <p class="hero-subtitle">
+          Te convido para celebrar<br />
+          esta data tão especial comigo!
+        </p>
+
+        <!-- Bloco Data / Hora fiel ao convite -->
+        <div class="date-strip" role="group" aria-label="Data e horário da festa">
+          <div class="date-col">
+            <span class="date-script">Domingo</span>
+          </div>
+          <div class="pink-divider" aria-hidden="true"></div>
+          <div class="date-col date-col-center">
+            <span class="date-script">Dez</span>
+            <span class="date-script date-day">27</span>
+          </div>
+          <div class="pink-divider" aria-hidden="true"></div>
+          <div class="date-col">
+            <span class="date-script">21:00</span>
+          </div>
+        </div>
+
+        <!-- Local resumido -->
+        <div class="hero-location-mini">
+          <p class="hero-venue">Local: <strong>Espaço Tulipa</strong></p>
+          <p class="hero-address">Av. Hildebrando de Lima, 240 — KM 18 — Osasco</p>
+        </div>
+
+        <!-- Contagem regressiva -->
+        <div class="countdown" id="countdown" aria-label="Contagem regressiva para a festa">
+          <div class="cd-box">
+            <span class="cd-num" id="cd-days">00</span>
+            <span class="cd-label">Dias</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-hours">00</span>
+            <span class="cd-label">Horas</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-mins">00</span>
+            <span class="cd-label">Min</span>
+          </div>
+          <div class="cd-box">
+            <span class="cd-num" id="cd-secs">00</span>
+            <span class="cd-label">Seg</span>
+          </div>
+        </div>
+
+        <!-- Botões de ação -->
+        <div class="hero-actions">
+          <a href="#local" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Como Chegar
+          </a>
+          <a href="#dress-code" class="btn btn-glass">
+            ✨ Dress Code
+          </a>
+          <a href="#presentes" class="btn btn-glass">
+            🎁 Dicas de Presentes
+          </a>
+        </div>
+
+        <button type="button" class="view-invite-link" id="open-invite-btn">
+          Ver arte original do convite
+        </button>
+      </div>
+
+      <a href="#local" class="scroll-indicator" aria-label="Rolar para informações do evento">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ==================== LOCAL & MAPA ==================== -->
+    <section class="section" id="local">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Onde vai ser</span>
+          <h2 class="section-title">Localização &amp; Detalhes</h2>
+          <p class="section-desc">
+            Prepare o brilho e venha comemorar essa noite inesquecível!
+          </p>
+        </div>
+
+        <div class="location-grid reveal">
+          <!-- Card de Informações -->
+          <div class="glass-card info-card">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Data</span>
+                <p class="info-value">Domingo, 27 de Dezembro</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Horário</span>
+                <p class="info-value">A partir das 21:00</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Local</span>
+                <p class="info-value">Espaço Tulipa</p>
+                <p class="info-subvalue">Av. Hildebrando de Lima, 240 — KM 18, Osasco - SP</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon info-icon-pink">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div>
+                <span class="info-label">Dress Code</span>
+                <p class="info-value">Balada <span class="italic-accent">(Não se esqueça de brilhar)</span></p>
+              </div>
+            </div>
+
+            <div class="map-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Espa%C3%A7o+Tulipa,+Av.+Hildebrando+de+Lima,+240+-+KM+18,+Osasco+-+SP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                Abrir no Google Maps
+              </a>
+
+              <div class="map-actions-row">
+                <a
+                  href="https://waze.com/ul?q=Av.%20Hildebrando%20de%20Lima%2C%20240%20Osasco%20SP"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-glass"
+                >
+                  Abrir no Waze
+                </a>
+                <button type="button" class="btn btn-glass" id="copy-address-btn">
+                  Copiar Endereço
+                </button>
+              </div>
+
+              <a
+                href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=18+Anos+da+Mavi+%E2%9C%A8&dates=20261228T000000Z/20261228T060000Z&details=Festa+de+18+anos+da+Mavi!+Dress+code%3A+Balada+(N%C3%A3o+se+esque%C3%A7a+de+brilhar).&location=Espa%C3%A7o+Tulipa+-+Av.+Hildebrando+de+Lima,+240+-+KM+18,+Osasco+-+SP"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="calendar-link"
+              >
+                + Salvar lembrete no Google Agenda
+              </a>
+            </div>
+          </div>
+
+          <!-- Mapa Incorporado -->
+          <div class="glass-card map-card">
+            <div class="map-embed-wrapper">
+              <iframe
+                title="Mapa do Espaço Tulipa em Osasco"
+                src="https://maps.google.com/maps?q=Espa%C3%A7o+Tulipa,+Av.+Hildebrando+de+Lima,+240+-+KM18,+Osasco+-+SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="map-footer-bar">
+              <span>📍 Espaço Tulipa • KM 18, Osasco - SP</span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Av.+Hildebrando+de+Lima,+240,+Osasco+-+SP"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Traçar rota →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DRESS CODE ==================== -->
+    <section class="section section-alt" id="dress-code">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">O que vestir</span>
+          <h2 class="section-title">Dress Code: Balada</h2>
+          <p class="section-subtitle-script">(Não se esqueça de brilhar ✨)</p>
+          <p class="section-desc">
+            Aposte em paetê, tecidos metalizados, brilho, all black estiloso ou um toque de bordô e prata.
+            Confira as referências abaixo para se inspirar — clique em qualquer imagem para ampliar!
+          </p>
+        </div>
+
+        <!-- Vibe Pills -->
+        <div class="vibe-tags reveal">
+          <span class="vibe-tag">✨ Paetê &amp; Glitter</span>
+          <span class="vibe-tag">🖤 All Black Glam</span>
+          <span class="vibe-tag">🪩 Prata &amp; Metalizado</span>
+          <span class="vibe-tag">🍷 Toque Bordô / Vermelho</span>
+          <span class="vibe-tag">🥂 Social Balada Chic</span>
+        </div>
+
+        <!-- Filtros da galeria -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar inspirações de dress code">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos (5)</button>
+          <button type="button" class="filter-btn" data-filter="feminino" role="tab" aria-selected="false">Feminino</button>
+          <button type="button" class="filter-btn" data-filter="masculino" role="tab" aria-selected="false">Masculino</button>
+          <button type="button" class="filter-btn" data-filter="unissex" role="tab" aria-selected="false">All Black &amp; Brilho</button>
+        </div>
+
+        <!-- Galeria de Referências -->
+        <div class="lookbook-grid" id="lookbook-grid">
+          <figure class="look-card reveal" data-category="feminino">
+            <div class="look-img-wrap">
+              <img src="assets/images/dresscode-fem-brilho.jpg" alt="Inspiração feminina: looks de balada com brilho, paetê e prata" loading="lazy" />
+              <div class="look-overlay">
+                <span class="zoom-pill">🔍 Ampliar</span>
+              </div>
+            </div>
+            <figcaption class="look-caption">
+              <span class="look-badge">Feminino</span>
+              <h3>Disco &amp; Paetê</h3>
+              <p>Saias e tops de brilho, metalizados, prata, dourado e combinações de festa.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="look-card reveal" data-category="unissex">
+            <div class="look-img-wrap">
+              <img src="assets/images/dresscode-allblack.jpg" alt="Inspiração all black com brilho para ela e para ele" loading="lazy" />
+              <div class="look-overlay">
+                <span class="zoom-pill">🔍 Ampliar</span>
+              </div>
+            </div>
+            <figcaption class="look-caption">
+              <span class="look-badge look-badge-pink">All Black &amp; Brilho</span>
+              <h3>Preto + Glitter</h3>
+              <p>Looks all black com pontos de luz, transparência, strass e acabamento glam.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="look-card reveal" data-category="feminino">
+            <div class="look-img-wrap">
+              <img src="assets/images/dresscode-fem-paete.jpg" alt="Inspiração feminina: vermelho, bordô, preto e prata em paetê" loading="lazy" />
+              <div class="look-overlay">
+                <span class="zoom-pill">🔍 Ampliar</span>
+              </div>
+            </div>
+            <figcaption class="look-caption">
+              <span class="look-badge">Feminino</span>
+              <h3>Paetê Vermelho, Preto &amp; Prata</h3>
+              <p>Vestidos, saias de paetê e tops brilhantes combinados com jeans ou preto.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="look-card reveal" data-category="masculino">
+            <div class="look-img-wrap">
+              <img src="assets/images/dresscode-masc-balada.jpg" alt="Inspiração masculina: camisas acetinadas, preto, azul marinho e jaqueta" loading="lazy" />
+              <div class="look-overlay">
+                <span class="zoom-pill">🔍 Ampliar</span>
+              </div>
+            </div>
+            <figcaption class="look-caption">
+              <span class="look-badge look-badge-silver">Masculino</span>
+              <h3>Balada Noturno</h3>
+              <p>Camisas acetinadas ou texturizadas, jaqueta, preto total e tons de azul marinho.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="look-card reveal" data-category="masculino">
+            <div class="look-img-wrap">
+              <img src="assets/images/dresscode-masc-chic.jpg" alt="Inspiração masculina: social moderno em preto, branco e bordô" loading="lazy" />
+              <div class="look-overlay">
+                <span class="zoom-pill">🔍 Ampliar</span>
+              </div>
+            </div>
+            <figcaption class="look-caption">
+              <span class="look-badge look-badge-silver">Masculino</span>
+              <h3>Chic &amp; Moderno</h3>
+              <p>Camisas de botão, calças de alfaiataria ou retas em preto, branco e bordô.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DICAS DE PRESENTES ==================== -->
+    <section class="section" id="presentes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Wishlist de 18 Anos</span>
+          <h2 class="section-title">Dicas de Presentes</h2>
+          <p class="section-desc">
+            Sua presença já é o maior presente! Mas se quiser me mimar nessa nova fase,
+            separei algumas ideias, tamanhos e cores que eu amo ✨
+          </p>
+        </div>
+
+        <!-- Barra rápida de tamanhos -->
+        <div class="sizes-banner glass-card reveal" aria-label="Resumo de tamanhos">
+          <div class="size-pill">
+            <span class="size-cat">Blusas &amp; Vestidos</span>
+            <strong class="size-val">TAM P / M</strong>
+          </div>
+          <div class="size-sep" aria-hidden="true"></div>
+          <div class="size-pill">
+            <span class="size-cat">Calças, Shorts &amp; Saias</span>
+            <strong class="size-val">TAM 40 / 42</strong>
+          </div>
+          <div class="size-sep" aria-hidden="true"></div>
+          <div class="size-pill">
+            <span class="size-cat">Calçados</span>
+            <strong class="size-val">TAM 37 / 38</strong>
+          </div>
+        </div>
+
+        <!-- Grid de Presentes com Imagens de Referência -->
+        <div class="gifts-grid">
+          <!-- 1. Moda & Calçados -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-moda.jpg" alt="Referência de roupas e calçados" loading="lazy" />
+              <span class="gift-chip">Moda &amp; Calçados</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Parte de Cima &amp; Vestidos</strong>
+                    <span class="meta-tag">TAM P/M</span>
+                  </div>
+                  <p>Camiseta, cropped, blusinhas, vestidos, blusas ou jaquetas.</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Parte de Baixo</strong>
+                    <span class="meta-tag">TAM 40/42</span>
+                  </div>
+                  <p>Calças, shorts ou saia.</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Calçados</strong>
+                    <span class="meta-tag">TAM 37/38</span>
+                  </div>
+                  <p>Qualquer modelo estiloso na numeração 37/38.</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 2. Acessórios, Óculos & Relógio -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-acessorios.jpg" alt="Referência de acessórios dourados, óculos de sol e relógio" loading="lazy" />
+              <span class="gift-chip">Acessórios</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Joias &amp; Acessórios</strong>
+                    <span class="meta-tag meta-tag-gold">Pref. Dourado</span>
+                  </div>
+                  <p>Dourado ou prata — colar, pulseira, brincos ou anéis.</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Óculos de Sol</strong>
+                  </div>
+                  <p>Preto ou marrom.</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Relógio de Pulso</strong>
+                  </div>
+                  <p>Marrom, preto, prata ou dourado.</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 3. Bolsas, Carteira & Necessaire -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-bolsas.jpg" alt="Referência de bolsas transversais, carteira e necessaire" loading="lazy" />
+              <span class="gift-chip">Bolsas &amp; Cia</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Bolsas, Carteira &amp; Necessaire</strong>
+                  </div>
+                  <p>Bolsa transversal (pequena ou grande), carteira ou necessaire.</p>
+                </li>
+              </ul>
+              <div class="color-palette" aria-label="Cores preferidas">
+                <span class="palette-label">Cores preferidas:</span>
+                <div class="swatches">
+                  <span class="swatch-item"><i class="swatch" style="background:#141416"></i>Preta</span>
+                  <span class="swatch-item"><i class="swatch" style="background:#162447"></i>Azul Marinho</span>
+                  <span class="swatch-item"><i class="swatch" style="background:#e58ca8"></i>Rosa</span>
+                  <span class="swatch-item"><i class="swatch" style="background:#6b442a"></i>Marrom</span>
+                  <span class="swatch-item"><i class="swatch" style="background:#6c1428"></i>Bordô</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Perfumaria & Maquiagem -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-beleza.jpg" alt="Referência de perfumaria e maquiagem" loading="lazy" />
+              <span class="gift-chip">Beleza</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Perfumaria</strong>
+                  </div>
+                  <p>Perfumes, body splash, hidratante ou esfoliante.</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Maquiagem</strong>
+                    <span class="meta-tag">Qualquer tipo</span>
+                  </div>
+                  <p>Ex: paleta de sombras, blush, iluminador, contorno, rímel, gloss…</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 5. Cabelo Cacheado & Skin Care -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-autocuidado.jpg" alt="Referência de produtos para cabelo cacheado e skin care" loading="lazy" />
+              <span class="gift-chip">Autocuidado</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Cabelo Cacheado</strong>
+                  </div>
+                  <p>Produtos para cabelo cacheado (cremes, óleos, máscaras, finalizadores).</p>
+                </li>
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Skin Care</strong>
+                  </div>
+                  <p>Hidratante, sérum facial e itens de cuidados com a pele…</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 6. Livros -->
+          <article class="gift-card glass-card reveal">
+            <div class="gift-media">
+              <img src="assets/images/gift-livros.jpg" alt="Referência de livros de romance" loading="lazy" />
+              <span class="gift-chip">Leitura</span>
+            </div>
+            <div class="gift-body">
+              <ul class="gift-list">
+                <li>
+                  <div class="gift-item-head">
+                    <strong>Livros</strong>
+                    <span class="meta-tag meta-tag-pink">Romance</span>
+                  </div>
+                  <p>Gênero romance — amo boas histórias apaixonantes e envolventes!</p>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card Especial PIX -->
+        <div class="pix-card glass-card reveal" id="pix">
+          <div class="pix-glow" aria-hidden="true"></div>
+          <div class="pix-content">
+            <div class="pix-badge">💸 Presente Prático</div>
+            <h3>Prefere presentear via Pix?</h3>
+            <p>Qualquer valor com carinho ajuda a realizar os sonhos dessa nova fase dos 18 anos!</p>
+          </div>
+          <div class="pix-action-box">
+            <div class="pix-key-display">
+              <span class="pix-key-label">Chave Pix (CPF)</span>
+              <code class="pix-key-value" id="pix-key-text">532.434.548-24</code>
+            </div>
+            <button type="button" class="btn btn-primary" id="copy-pix-btn" data-pix="53243454824">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copiar Chave Pix</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-18">18 anos da Mavi</div>
+      <p class="footer-quote">Nos vemos na pista! Não se esqueça de brilhar ✨🪩</p>
+      <p class="footer-meta">Domingo, 27 de Dezembro • 21:00 • Espaço Tulipa — Osasco</p>
+      <a href="#inicio" class="back-to-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== LIGHTBOX MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visualizador de imagem">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Fechar imagem">&times;</button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Imagem anterior">&#8249;</button>
+    <div class="lb-stage">
+      <img src="" alt="" id="lb-img" />
+      <p class="lb-caption" id="lb-caption"></p>
+    </div>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Próxima imagem">&#8250;</button>
+  </div>
+
+  <!-- Toast de feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
